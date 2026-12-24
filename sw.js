@@ -2,7 +2,7 @@
 // 빌드할 때 vite.config.js 가 __FILES__ 와 __VERSION__ 을 채워 dist/sw.js 로 만든다.
 // 내역은 다루지 않는다(내역 사본은 cache.js). 시트와의 통신도 그대로 지나가게 둔다.
 const PREFIX = 'family-ledger-'
-const CACHE = PREFIX + '851ed9aebfa9'
+const CACHE = PREFIX + '6bfe198ff903'
 const FILES = ["apple-touch-icon.png","assets/banksaladFile-BspFeEBC.js","assets/index-BaHLis8v.css","assets/index-HOu0ipZL.js","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","./","manifest.webmanifest"]
 
 self.addEventListener('install', (e) => {
@@ -27,7 +27,8 @@ self.addEventListener('activate', (e) => {
 // 첫 화면은 새것을 먼저 받아 본다. 3초 안에 못 받으면 휴대폰에 둔 것을 쓴다
 async function page(request) {
   const saved = async () => (await caches.open(CACHE)).match('./', { ignoreVary: true })
-  const fresh = fetch(request)
+  // 올린 곳(GitHub Pages)이 첫 화면을 10분 동안 옛것으로 쓰게 하므로, 새것이 있는지 매번 물어본다
+  const fresh = fetch(request.url, { cache: 'no-cache' })
   fresh.catch(() => {})
   try {
     const slow = new Promise((resolve) => setTimeout(resolve, 3000))
