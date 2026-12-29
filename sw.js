@@ -2,8 +2,8 @@
 // 빌드할 때 vite.config.js 가 __FILES__ 와 __VERSION__ 을 채워 dist/sw.js 로 만든다.
 // 내역은 다루지 않는다(내역 사본은 cache.js). 시트와의 통신도 그대로 지나가게 둔다.
 const PREFIX = 'family-ledger-'
-const CACHE = PREFIX + '3ec0a2d69c34'
-const FILES = ["apple-touch-icon.png","assets/banksaladFile-Bcm2ZXwz.js","assets/index-D45zSLyY.js","assets/index-DV9gGJkS.css","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","./","manifest.webmanifest"]
+const CACHE = PREFIX + '56853d6015d6'
+const FILES = ["apple-touch-icon.png","assets/banksaladFile-DXMWgKXT.js","assets/index-D25buMnX.js","assets/index-DV9gGJkS.css","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","./","manifest.webmanifest"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
