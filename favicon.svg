@@ -1,5 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="11" fill="#ff6155"/>
-  <rect x="12" y="9" width="24" height="30" rx="4" fill="#fff"/>
-  <path d="M17 18h14M17 24h14M17 30h8" stroke="#ff6155" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="117" fill="#ff6155"/>
+  <g transform="translate(512 0) scale(-1 1) translate(256 256) scale(1.1) translate(-266 -296)">
+    <g fill="#fff" stroke="#fff" stroke-width="0" stroke-linejoin="round">
+      <rect x="166" y="360" width="48" height="74" rx="16"/>
+      <rect x="288" y="360" width="48" height="74" rx="16"/>
+      <path d="M305 205.4 L317.6 163.4 Q344.2 171.8 347 205.4 Z" stroke-width="9.8"/>
+      <ellipse cx="246" cy="292" rx="150" ry="114"/>
+      <rect x="366" y="262" width="70" height="68" rx="26"/>
+    </g>
+    <circle cx="334" cy="258" r="12" fill="#ff6155"/>
+    <path d="M172 215.8 A129 93 0 0 1 296 206.3" fill="none" stroke="#ff6155" stroke-width="12" stroke-linecap="round"/>
+  </g>
 </svg>
